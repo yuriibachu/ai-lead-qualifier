@@ -1,5 +1,7 @@
 # AI Lead Qualifier
 
+![cover](docs/cover.png)
+
 Stop reading every contact-form submission by hand. This webhook service takes leads from **any form**,
 lets AI **score, classify and summarise** them, saves them to your CRM, pings sales on Slack for hot
 leads only, and drafts a personal follow-up email — in about two seconds.
